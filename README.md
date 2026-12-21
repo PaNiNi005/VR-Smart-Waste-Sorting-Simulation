@@ -21,3 +21,13 @@
 1. `git clone https://github.com/PaNiNi005/VR-Smart-Waste-Sorting-Simulation.git`
 2. เปิดโฟลเดอร์โปรเจกต์ใน VS Code หรือ Android Studio
 3. รัน `flutter pub get` และ `flutter run`
+
+## บทบาทของฉัน
+ในโปรเจกต์นี้มีส่วนร่วมในการทำงานร่วมกับทีม โดยเน้นด้านการทำความเข้าใจโจทย์ การจัดระเบียบรายละเอียดของระบบ และการสื่อสารภาพรวม:
+ร่วมสรุปขั้นตอนการทำงานและเงื่อนไขการจำลองให้สอดคล้องกับเป้าหมายของโปรเจกต์
+ช่วยตรวจสอบความเรียบร้อยของเอกสาร/โครงสร้างโปรเจกต์และการนำเสนอภาพรวม
+ประสานงานกับทีมพัฒนาเพื่อให้รายละเอียดหน้าจอและขั้นตอนการทำงานตรงกัน
+
+## Demo
+<img width="1917" height="835" alt="Screenshot 2026-10-05 102357" src="https://github.com/user-attachments/assets/4f43bfc9-d5b4-41fa-89cd-4dc566201869" />
+<img width="1916" height="1006" alt="Screenshot 2026-10-05 101853" src="https://github.com/user-attachments/assets/dd34d193-87f6-4a69-b6d0-f786898aaa2f" />
