@@ -8,17 +8,16 @@
 
 
 ## ภาพรวมฟีเจอร์และโจทย์ของระบบ
-- **ระบบยืนยันตัวตน (Authentication):** รองรับการเข้าสู่ระบบและแยกสถานะผู้ใช้งานเบื้องต้น
-- **การตั้งค่าโปรไฟล์ผู้ใช้ (User Profile Setup):** เก็บข้อมูลพื้นฐานสำหรับปรับมุมมองและการติดตามผล
-- **หน้าแดชบอร์ดหลัก (Home Dashboard):** สรุปข้อมูลภาพรวมและสถานะความคืบหน้าให้เข้าใจง่ายในหน้าเดียว
-- **ปฏิทินการออกกำลังกาย (Workout Calendar):** ช่วยวางแผนและติดตามวันที่ทำกิจกรรมหรือออกกำลังกายย้อนหลัง
+- **สภาพแวดล้อมโรงงานและสายพานจำลอง:** สร้างพื้นที่จำลองสำหรับทดสอบมุมมองและการลำเลียงวัตถุ
+- **กลไกการจำลองการคัดแยก:** แสดงลำดับการทำงานและจุดสังเกตของกระบวนการคัดแยกขยะ
+- **การสื่อสารและเอกสารประกอบ:** ใช้ประกอบการอธิบาย flow การทำงานและขอบเขตระบบให้ผู้เกี่ยวข้องเข้าใจตรงกัน
 
 ## เทคโนโลยีและเครื่องมือที่ใช้
-- **Frontend / Mobile:** Flutter, Dart
-- **Business Analysis & Design:** การวิเคราะห์ความต้องการเบื้องต้น (Requirements Gathering), User Story / Flow เบื้องต้น, Wireframe & UX/UI Layout
-- **Version Control:** Git, GitHub
+- **VR & 3D Engine:** Unity, ProBuilder, Git LFS (สำหรับไฟล์ขนาดใหญ่)
+- **Workflow & Documentation:** การสรุปขั้นตอนการทำงาน, การตรวจสอบความสอดคล้องของระบบ, Git & GitHub
 
 ## วิธีรันและเปิดดูโปรเจกต์
-1. โคลน Repository มายังเครื่อง:
-   ```bash
-   git clone [https://github.com/PaNiNi005/statfit-ba.git](https://github.com/PaNiNi005/statfit-ba.git)
+## วิธีรัน
+1. `git clone https://github.com/PaNiNi005/VR-Smart-Waste-Sorting-Simulation.git`
+2. เปิดโฟลเดอร์โปรเจกต์ใน VS Code หรือ Android Studio
+3. รัน `flutter pub get` และ `flutter run`
