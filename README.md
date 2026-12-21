@@ -30,4 +30,3 @@
 
 ## Demo
 <img width="1917" height="835" alt="Screenshot 2026-10-05 102357" src="https://github.com/user-attachments/assets/4f43bfc9-d5b4-41fa-89cd-4dc566201869" />
-<img width="1916" height="1006" alt="Screenshot 2026-10-05 101853" src="https://github.com/user-attachments/assets/dd34d193-87f6-4a69-b6d0-f786898aaa2f" />
